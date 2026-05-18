@@ -212,7 +212,7 @@ Shows conversation history used by Research and Synthesis agents.
     The energy storage segment is expanding alongside FSD v12 rollout.
 
 ---
-
+```
 ## Traceability — LangSmith
 
 Every LLM call across all 4 agents is automatically traced to LangSmith because
